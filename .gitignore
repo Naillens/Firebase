@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.DS_Store
+
+# NEVER push your Firebase service account key to GitHub
+src/main/resources/files/key.json

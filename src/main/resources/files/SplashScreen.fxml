@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<StackPane prefHeight="571.0" prefWidth="894.0" styleClass="splash-root"
+           xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.csc325_firebase_webview_auth.view.SplashScreenController">
+    <children>
+        <VBox fx:id="splashBox" alignment="CENTER" spacing="18.0" styleClass="splash-box" maxWidth="420" maxHeight="300">
+            <children>
+                <Label styleClass="splash-title" text="FSC CSC325" />
+                <Label styleClass="splash-subtitle" text="Firebase WebView Auth" />
+                <ProgressIndicator prefWidth="46" prefHeight="46" />
+                <Label styleClass="splash-footer" text="Connecting to Firebase..." />
+            </children>
+            <padding><Insets bottom="30.0" left="30.0" right="30.0" top="30.0" /></padding>
+        </VBox>
+    </children>
+</StackPane>

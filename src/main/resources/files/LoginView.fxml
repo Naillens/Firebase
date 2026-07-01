@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<StackPane prefHeight="571.0" prefWidth="894.0" styleClass="auth-root"
+           xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.csc325_firebase_webview_auth.view.LoginController">
+    <children>
+        <VBox alignment="CENTER" spacing="12.0" styleClass="auth-card" maxWidth="380" maxHeight="360">
+            <children>
+                <Label styleClass="auth-title" text="Sign In" />
+                <Label styleClass="auth-subtitle" text="Welcome back to CSC325" />
+                <TextField fx:id="emailField" promptText="Email" />
+                <PasswordField fx:id="passwordField" promptText="Password" />
+                <Button defaultButton="true" maxWidth="1.7976931348623157E308"
+                        onAction="#handleSignIn" styleClass="panel-button" text="Sign In" />
+                <Hyperlink onAction="#goToRegister" text="No account? Create one" />
+                <Label fx:id="errorLabel" styleClass="error-label" wrapText="true" />
+            </children>
+            <padding><Insets bottom="28.0" left="28.0" right="28.0" top="28.0" /></padding>
+        </VBox>
+    </children>
+</StackPane>
